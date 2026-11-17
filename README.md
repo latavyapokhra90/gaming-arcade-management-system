@@ -138,9 +138,9 @@ Run the rows in order: later rows rely on earlier ones. Rows 1–11 and 13–43 
 
 | Member | Name | Roll number | Built |
 |---|---|---|---|
-| M1 | | | storage, safety, /health, /stats, integration, README |
-| M2 | | | models, game catalogue |
-| M3 | | | settings, machine status, delete machine |
-| M4 | | | helpers, check_role, player desk |
-| M5 | | | Recharge model, recharges, closing cards, test checklist |
-| M6 | | | play sessions (start, end, list) |
+| M1 |Latavya Pokhra|IC2026025| storage, safety, /health, /stats, integration, README |
+| M2 |Arya Malyala|BC2026018| models, game catalogue |
+| M3 |Disha Singh|IC2026015| settings, machine status, delete machine |
+| M4 |Naman Sachdeva|BC2026067| helpers, check_role, player desk |
+| M5 |Ishan Mittal|IC2026020| Recharge model, recharges, closing cards, test checklist |
+| M6 |Tanish Agrawal|IC2026051| play sessions (start, end, list) |
