@@ -5,7 +5,7 @@ Staff run the counter and the floor; the manager controls the machines and watch
 
 ## Run it
 
-Download main.py, check_arcade.py and requirements.txt in a folder and follow the following instructions
+Clone this repository (or download main.py, check_arcade.py and requirements.txt into one folder), then:
 
 ```
 python -m venv venv
@@ -173,3 +173,5 @@ along with more checks for every role, limit and filter.
 | M4 |Naman Sachdeva|BC2026067| helpers, check_role, player desk |
 | M5 |Ishan Mittal|IC2026020| Recharge model, recharges, closing cards, test checklist |
 | M6 |Tanish Agrawal|IC2026051| play sessions (start, end, list), README |
+
+Each member's original pieces are on their branch (m1-stats-storage-lead … m6-play_sessions-testing); main.py joins them in order.
