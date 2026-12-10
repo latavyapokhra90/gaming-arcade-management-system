@@ -6,7 +6,7 @@ counter, swipe it at machines to play, and the manager watches the business.
 
 Run:
     pip install -r requirements.txt
- uvicorn main:app --reload   
+    uvicorn main:app --reload   
     then open http://127.0.0.1:8000/docs
 
 Clean start: stop the server, delete the four .json files, start it again.
