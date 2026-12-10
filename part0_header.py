@@ -1,7 +1,5 @@
 #@ part0_header.py · owner M1 (Team Lead & Integrator)
 #@ module docstring and imports (top of main.py)
-#@ This is one piece of main.py; it does not run on its own. M1 joins all the
-#@ pieces with assemble.py. Lines starting with #@ are removed when joining.
 """
 Gaming Arcade Management System
 ================================
