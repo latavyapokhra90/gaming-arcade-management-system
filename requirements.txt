@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn>=0.27
+pydantic>=2.5
+requests>=2.31
+# Tested with Python 3.13, fastapi 0.162.2, uvicorn 0.54.0, pydantic 2.13.5, requests 2.34.2.
+# Works on Python 3.9+. After everyone has installed, pin exact versions with:  pip freeze > requirements.txt
