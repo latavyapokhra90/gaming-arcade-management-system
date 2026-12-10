@@ -5,7 +5,7 @@ Staff run the counter and the floor; the manager controls the machines and watch
 
 ## Run it
 
-Download main.py, check_aracde.py and requirements.txt in a folder and follow the following instructions
+Download main.py, check_arcade.py and requirements.txt in a folder and follow the following instructions
 
 ```
 python -m venv venv
